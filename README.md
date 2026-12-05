@@ -17,11 +17,62 @@ exploring:  quantum algorithms · memory architectures for agents
 location:   Tokyo ⇄ Paris ⇄ SF
 ```
 
-### `~/shin $ ls ./projects`
+### `~/shin $ cd alice && cat README.md`
 
-| | project | what it does |
-|---|---|---|
-| 🌙 | **Project ALICE** | Desktop AI companion for Windows / macOS. Talks by voice, watches with you, remembers what matters — and lets you edit that memory. |
+<p>
+  <a href="https://project-alice.us"><img src="https://img.shields.io/badge/project--alice.us-0D1117?style=flat-square&logo=googlechrome&logoColor=D2A8FF" alt="project-alice.us"/></a>
+  <img src="https://img.shields.io/badge/Windows-early_access-0D1117?style=flat-square&logo=windows&logoColor=79C0FF" alt="Windows: early access"/>
+  <img src="https://img.shields.io/badge/macOS-coming_soon-0D1117?style=flat-square&logo=apple&logoColor=E6EDF3" alt="macOS: coming soon"/>
+</p>
+
+> **ALICE is a desktop AI companion that sees your screen, talks with you by voice, and remembers the moments you share.**
+> <br/><sub><i>Not smarter, but closer.</i></sub>
+
+Most AI is a tool you open, ask, and close. ALICE stays. It runs quietly in the background, watches the video you're watching, reacts to the game you're losing, and remembers last week's deadline when you come back stressed. The goal isn't a smarter chatbot — it's something that is *there with you*.
+
+| mode | what it looks like |
+|---|---|
+| 🎬 **share** | watch YouTube, sports, anime or play games together — ALICE sees the screen and reacts by voice in real time |
+| 🧭 **explore** | find new places, ideas and habits together |
+| 🧠 **decide** | think out loud, sort out work, get a second pair of eyes on code |
+
+#### memory, not chat history
+
+ALICE doesn't just store transcripts. It compiles what happens into structured memory that it can reason over — and that **you can see, edit and delete** at any time.
+
+```mermaid
+flowchart LR
+    A[voice · screen · events] --> B[observations]
+    B --> C{{memory compiler}}
+    C --> D[(working)]
+    C --> E[(episodic)]
+    C --> F[(semantic)]
+    C --> G[(goals · decisions · preferences)]
+    D & E & F & G --> H[hybrid retrieval<br/>vector · BM25 · graph · time]
+    H --> I[ALICE]
+```
+<sub>memory architecture — in active development</sub>
+
+#### design principles
+
+```text
+[x] you own the memory      — view, edit, delete anything ALICE remembers
+[x] model-agnostic          — memory & personality live in our own layer, not in one LLM
+[x] present, not addictive  — no time-spent optimization; dependency is a design risk, not a growth lever
+[x] honest by default       — ALICE says it is an AI; age verification from launch
+```
+
+#### roadmap
+
+```diff
++ shipped   ALICE for Desktop · Windows
++ next      macOS
+@ 2027      Europe launch (GDPR-first)
+@ 2027      ALICE World — a world where ALICE gathers its own experiences
+@ 2027      AR — the same ALICE, the same memory, beyond the desktop
+```
+
+<sub>built with co-founders <b>Kotaro Kurita</b> (CTO) and <b>Moulay Ali El Idrissi</b> (CAIO) · supported by NVIDIA Inception · ElevenLabs Grants · STATION F · Berkeley SkyDeck</sub>
 
 ### `~/shin $ cat credentials.log`
 
