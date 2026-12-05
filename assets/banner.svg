@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0D17"/>
+      <stop offset="60%" stop-color="#141833"/>
+      <stop offset="100%" stop-color="#2A1B3D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.5">
+      <stop offset="0%" stop-color="#8B7CFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8B7CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.12" cy="1" r="0.45">
+      <stop offset="0%" stop-color="#FF8FB1" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#FF8FB1" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .name { font: 700 64px -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif; fill: #F4F3FF; letter-spacing: -1px; }
+      .role { font: 500 24px -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif; fill: #B9B4FF; letter-spacing: 0.5px; }
+      .tag  { font: 400 18px ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: #8A8FB3; }
+      .orbit { fill: none; stroke: #8B7CFF; stroke-opacity: 0.35; }
+      @keyframes pulse { 0%,100% { opacity: .35 } 50% { opacity: 1 } }
+      .dot { animation: pulse 3s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+  <rect width="1280" height="320" fill="url(#glow2)"/>
+  <g transform="translate(1060 150)">
+    <circle r="92" class="orbit" stroke-width="1.5"/>
+    <circle r="132" class="orbit" stroke-width="1" stroke-dasharray="3 7"/>
+    <circle r="36" fill="#8B7CFF" fill-opacity="0.9"/>
+    <circle r="36" fill="none" stroke="#F4F3FF" stroke-opacity="0.6"/>
+    <circle class="dot" cx="92" cy="0" r="6" fill="#FF8FB1"/>
+    <circle class="dot" cx="-93" cy="-93" r="4" fill="#F4F3FF" style="animation-delay:1.2s"/>
+  </g>
+  <text x="80" y="140" class="name">Shinnosuke Nakano</text>
+  <text x="82" y="190" class="role">Co-founder &amp; CEO, Project ALICE</text>
+  <text x="82" y="245" class="tag">// building an AI companion that lives on your desktop</text>
+</svg>
